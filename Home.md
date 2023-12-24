@@ -11,7 +11,7 @@ All the documentation and the preparation process for our project can be reviewe
 | `Mustafa Furkan EROĞLU` | 201817252 | MECE |
 ### Advisor
 | Name | 
-| --- | --- |---|
+| --- | 
 | `Dr. Öğr. Üyesi Serdar ARSLAN` |
 | `Prof. Dr. Can ÇOĞUN` |
 | `Dr. Öğr. Üyesi Ulaş BELDEK` |
