@@ -9,3 +9,10 @@ All the documentation and the preparation process for our project can be reviewe
 | `Ahmet Selim` | 201817030 | MECE |
 | `Burçak DOĞAN` | 201815020 | ME |
 | `Mustafa Furkan EROĞLU` | 201817252 | MECE |
+### Advisor
+| Name | 
+| --- | --- |---|
+| `Dr. Öğr. Üyesi Serdar ARSLAN` |
+| `Prof. Dr. Can ÇOĞUN` |
+| `Dr. Öğr. Üyesi Ulaş BELDEK` |
+| `Öğr. Gör. Dr. Onat Halis TOTUK` |
