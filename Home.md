@@ -1,1 +1,1 @@
-Welcome to the ceng-407-408-2023-2024-Transporter-Rover wiki!
+All the documentation and the preparation process for our project can be reviewed here.
