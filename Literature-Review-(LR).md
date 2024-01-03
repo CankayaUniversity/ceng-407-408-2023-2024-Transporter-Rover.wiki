@@ -154,3 +154,8 @@ plane and rotations along the Z-axis. Given the i − th QR label qri, the corre
 coordinates (with reference to the building coordinate system) could also be derived, denoted by 
 {xqri, yqri , zqri }. Together with the relative displacements {∆x, ∆y, ∆φ} CD, the downward camera 
 positions {xCD, yCD , zCD } Win the world frame could be computed.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_5.png)
+
+Afterwards, the AGV body positions {xB, yB, zB}^W in the world frame could also be derived as 
+follows.
