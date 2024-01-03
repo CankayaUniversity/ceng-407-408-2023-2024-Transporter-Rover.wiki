@@ -135,3 +135,6 @@ goods during a simulation time T^sim [sec]. The two-dimensional location of AGV 
 assumes AGV i follow the motion equation given as follows [19]:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_3.png)
+
+where vi(t) [m/sec], ωi(t) [rad/sec], θi(t) [rad] are the linear and angular velocities and the heading 
+direction of AGV i at time t. Furthermore, the velocity and acceleration are constrained as follows:
