@@ -189,7 +189,11 @@ System Configuration
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_9.png)
 
+Plated through-holes, commonly known as vias, are holes that facilitate connections between the layers of a circuit board, allowing the transmission of electric current. Leaded circuit components mounted on the board are inserted into these holes, serving as pathways for interlayer transmission. In surface mount technology, there are copper or solder-coated pads on which the components rest, providing a flat surface. Some conductive copper regions are interconnected by waterways, which conduct electric current. Thicker waterways are used for higher currents, while thinner ones suffice for lower currents.
 
+Printed Circuit Board (PCB) design is typically done using computer programs. Well-known PCB design software includes OrCad, Proteus (ISIS and ARES), Protel, and PCAD. Considerations in PCB design include trace spacing, via widths, placement of bypass capacitors, positioning of radio frequency-emitting components to minimize interference with integrated circuit elements, isolation using a Faraday cage if needed, and the separation of digital and analog ground planes.
+
+Materials like copper-clad laminates, where copper is bonded to materials such as fiberglass, are known as copper-clad FR4. The circuit schematic is transferred onto this material in the form of a thin film. Using a resistive ink or similar substance, conductive paths are drawn on the board, outlining the desired circuitry. The board is then exposed to a specialized acid mixture that selectively removes exposed copper, leaving behind the protected traces. After washing off the remaining ink layer, the circuit board is ready for use.
 ***
 V= linear AGV velocity (mm/s)  = angular AGV velocity (rad/s) W = distance between two sprockets = 400mm Vr = velocity of right wheel (mm/s) Vl = velocity of left wheel (mm/s) 
 
@@ -197,6 +201,12 @@ V= linear AGV velocity (mm/s)  = angular AGV velocity (rad/s) W = distance be
 Circuit boards (BDK for short, PCB[IV]) are plates made of separated insulating materials containing conductive (conductors are copper) paths and islands to mount electronic circuit elements and soldered inside sections between the surfaces.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/WhatsApp%20G%C3%B6rsel%202024-01-04%20saat%2001.13.55_d408d743.jpg)
+
+Plated through-holes, commonly known as vias, are holes that facilitate connections between the layers of a circuit board, allowing the transmission of electric current. Leaded circuit components mounted on the board are inserted into these holes, serving as pathways for interlayer transmission. In surface mount technology, there are copper or solder-coated pads on which the components rest, providing a flat surface. Some conductive copper regions are interconnected by waterways, which conduct electric current. Thicker waterways are used for higher currents, while thinner ones suffice for lower currents.
+
+Printed Circuit Board (PCB) design is typically done using computer programs. Well-known PCB design software includes OrCad, Proteus (ISIS and ARES), Protel, and PCAD. Considerations in PCB design include trace spacing, via widths, placement of bypass capacitors, positioning of radio frequency-emitting components to minimize interference with integrated circuit elements, isolation using a Faraday cage if needed, and the separation of digital and analog ground planes.
+
+Materials like copper-clad laminates, where copper is bonded to materials such as fiberglass, are known as copper-clad FR4. The circuit schematic is transferred onto this material in the form of a thin film. Using a resistive ink or similar substance, conductive paths are drawn on the board, outlining the desired circuitry. The board is then exposed to a specialized acid mixture that selectively removes exposed copper, leaving behind the protected traces. After washing off the remaining ink layer, the circuit board is ready for use.
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
