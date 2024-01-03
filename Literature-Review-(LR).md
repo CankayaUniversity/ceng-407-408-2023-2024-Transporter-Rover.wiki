@@ -57,3 +57,5 @@ the trajectories in a consistent manner. Secondly, the AGV positions and orienta
 estimated by the visual-QR measurements. Lastly, the map points and keyframes are jointly 
 optimized in the modified graph optimization framework. The contributions of this paper are 
 summarized as follows.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_1.png)
