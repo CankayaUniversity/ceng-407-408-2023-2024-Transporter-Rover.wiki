@@ -173,8 +173,7 @@ Shamsudhin, H. Su et al., “Progress in robotics for combating infectious disea
 vol. 6, no. 52, p. eabf1462, 2021. 
 * [5] J. Shang, J. Zhang, and C. Li, “Trajectory tracking control of agv based on time-varying state 
 feedback,” EURASIP Journal on Wireless Communications and Networking, no. 1, pp. 1–12, 2021. 
-* [6] M. De Ryck, M. Versteyhe, and F. Debrouwere, “Automated guided vehicle systems, state-of-theart control algorithms and techniques,” Journal of Manufacturing Systems, vol. 54, pp. 152–173, 
-2020.
+* [6] M. De Ryck, M. Versteyhe, and F. Debrouwere, “Automated guided vehicle systems, state-of-theart control algorithms and techniques,” Journal of Manufacturing Systems, vol. 54, pp. 152–173, 2020.
 * [7] M. Labbe and F. Michaud, “Rtab-map as an open-source lidar and visual ´ simultaneous 
 localization and mapping library for large-scale and longterm online operation,” Journal of Field 
 Robotics, vol. 36, no. 2, pp. 416–446, 2019. 
