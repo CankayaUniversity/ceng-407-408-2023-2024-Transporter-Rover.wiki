@@ -162,6 +162,13 @@ follows.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_6.png)
 
+### Design of an AGV system
+In this section of the report, it is concluded that the dimensions of the design should have a length of 420 mm, a width of 317 mm and a height of 220 mm as a result of the scanning and examination of the data results during the design of the automatic guided vehicle. The load capacity calculated so far and expected to lift is 5kg and it is agreed that it should be capable of lifting a load up to 60 mm into the air. It was decided that the vehicle should have two large and three small (drunk wheels).
+
+### VI.Frame Design
+Hellenak's kame was designed with the use of parametric technology. Parametric modeling resulted in alternate draws and rendered views and gave flexibility in designing various aspects of the vehicle. Extensive stress analysis gave the fmal form of the chassis, which is shown in Figure IV. [20]
+
+
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
 * [2] H. Mart´ınez-Barbera and D. Herrero-P ´ erez, “Autonomous navigation of ´ an automated guided  vehicle in industrial environments,” Robotics and Computer-Integrated Manufacturing, vol. 26, no. 4, pp. 296–311, 2010.
@@ -206,5 +213,12 @@ known gravity direction for uav navigation,” Science China Information Science
 13, 2021.
 * [19] D. Fox, W. Burgard, and S. Thrun, “The Dynamic Window Approach to Collision Avoidance,” IEEE 
 Robotics Automation Mag., Mar. 1997.
+* [20] Design and Development of an Automated Guided Vehicle, Georgios Kaloutsakis The Johns Hopkins University Department of Mechanical Engineering Baltimore, MD 21218, U3.A.
+* [21] V. Adams and A. Askenazi, Building Better Producis with Finite Element Analysis, Onword Press, U.S.A., 1999.
+* [22] “AGV Automated Guided Vehicles types of Battery”. [Online]. Available: https://www.agvnetwork.com/agv-types-ofbattery. [Accessed: 01-Nov.-2019].
+* [23] Design and Control of Material Transport System for Automated Guided Vehicle, Wu Xing, Lou Peihuang, Cai Qixiang, Zhou Chidong, Shen ke, Jin chen College of Mechanical and Electrical Engineering Nanjing University of Aeronautics and Astronautics Nanjing, P. R. China,2012.
+* [24] Design and Control of Material Transport System for Automated Guided Vehicle, Wu Xing, Lou Peihuang, Cai Qixiang, Zhou Chidong, Shen ke, Jin chen College of Mechanical and Electrical Engineering Nanjing University of Aeronautics and Astronautics Nanjing, P. R. China,2012.
+* [25] https://cdn.t3kys.com/media/upload/userFormUpload/brsVjKcxuF4eWPb0xGMyaXzDa1KKAsmu.pdf.
+* [26] Design and Development of an Automated Guided Vehicle for Educational Purposes, Khosro Bijanrostami Submitted to the Institute of Graduate Studies and Research in partial fulfillment of the requirements for the Degree of Master of Science in Mechanical Engineering Eastern Mediterranean University September 2011 Gazimağusa, North Cyprus
 ***
 
