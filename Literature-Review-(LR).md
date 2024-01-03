@@ -50,7 +50,7 @@ the warehouse. This fusion of technology and efficiency ensures a seamless orche
 enhancing the overall warehouse management ecosystem. A distinctive feature of our project involves
 envisioning the robot entering a waiting state, strategically positioned between two objects or vehicles.
 This intentional pause is not just a functional aspect but a strategic operational decision. It facilitates
-3 the fluid flow of goods within the warehouse, contributing to an organized and efficient task flow that
+the fluid flow of goods within the warehouse, contributing to an organized and efficient task flow that
 aligns with the dynamic nature of modern logistics. In summary, our autonomous warehouse robot
 project transcends the conventional boundaries of logistics, ushering in a new era of efficiency and
 precision. The amalgamation of advanced line-following mechanisms, intelligent decision-making
