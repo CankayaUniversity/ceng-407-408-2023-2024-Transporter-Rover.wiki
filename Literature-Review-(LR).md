@@ -168,6 +168,9 @@ In this section of the report, it is concluded that the dimensions of the design
 ### VI.Frame Design
 Hellenak's kame was designed with the use of parametric technology. Parametric modeling resulted in alternate draws and rendered views and gave flexibility in designing various aspects of the vehicle. Extensive stress analysis gave the fmal form of the chassis, which is shown in Figure IV. [20]
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_7.png)
+
+This design approach increases the strength of the system and as a result the system can lift more weight. A static analysis is conducted, in order to validate the strength of the aluminum structure. Specifically, the model of the structure is tested, in different loads, in order to estimate the limits of the design. Our main concern is to fmd out if the yield limit of the material used is exceeded and plastic deformations are developed. For the estimation of the stresses developed, the ANSYS specialized Finite Element Analysis @EA) program is used. Finite Element Analysis is used more and more in the development of new products, providing the manufacturers low cost redesign and optimization times. [21] 
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
