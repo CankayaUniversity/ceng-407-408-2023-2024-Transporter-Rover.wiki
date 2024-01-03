@@ -172,6 +172,16 @@ Hellenak's kame was designed with the use of parametric technology. Parametric m
 
 This design approach increases the strength of the system and as a result the system can lift more weight. A static analysis is conducted, in order to validate the strength of the aluminum structure. Specifically, the model of the structure is tested, in different loads, in order to estimate the limits of the design. Our main concern is to fmd out if the yield limit of the material used is exceeded and plastic deformations are developed. For the estimation of the stresses developed, the ANSYS specialized Finite Element Analysis @EA) program is used. Finite Element Analysis is used more and more in the development of new products, providing the manufacturers low cost redesign and optimization times. [21] 
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_8.png)
+### Motor Selection
+Motors The motor of AGV generally is mounted with an encoder in order to measure the distance of path. The motor type which are used in AGV are named as Geared DC motor, brushless DC motor, servo motor. these motors are selected based on their impacts on flexibility and accuracy of AGV movement. Drive mode is divided into single wheel drive, differential drive and omnidirectional drive. Single wheel drive means a driving wheel have the function of walking and steering and two driven wheels are fixed. Differential drive has two drive wheels that use the speed difference to realize rotation. Omnidirectional drive is much more flexible. With two driving and rotatable wheels, both parallel movement and differential drive function are available [22].
+###  LOAD TRANSFER METHODOLOGY 
+Unit load AGV has many kinds of decks (e.g. lift, roller, chain, etc) to transport materials. In the consideration of the transfer requirements of automobile assembly production lines, we suggest a material transport control methodology to locate AGV beside the load stand accurately and retrieve and deposit the pallet automatically. [23].
+### LOAD-TRANSFER MECHANISM DESIGN 
+In order to execute the retrieving and depositing behaviors required in the long-travel materials transport process, a bothside three-level push-pull load-transfer mechanism is designed. This mechanism contains a lifting module and a translational module, as shown in Fig.VIII[23].
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_9.png)
+
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
 * [2] H. Mart´ınez-Barbera and D. Herrero-P ´ erez, “Autonomous navigation of ´ an automated guided  vehicle in industrial environments,” Robotics and Computer-Integrated Manufacturing, vol. 26, no. 4, pp. 296–311, 2010.
