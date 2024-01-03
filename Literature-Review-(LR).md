@@ -188,6 +188,9 @@ System Configuration
  The configuration of the vehicle forces is shown in figure IV. It is seen that the two sprockets in the middle of the AGV are driving wheels, which are actuated separately by two DC motors. So there are two trajectories of line and arc for this kind of AGV. The center of linking line between two driving wheels is the kinematics origin of AGV. [26] Design and Development of an Automated Guided Vehicle for Educational Purposes, Khosro Bijanrostami Submitted to the Institute of Graduate Studies and Research in partial fulfillment of the requirements for the Degree of Master of Science in Mechanical Engineering Eastern Mediterranean University September 2011 Gazimağusa, North Cyprus
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_9.png)
+
+
+***
 V= linear AGV velocity (mm/s)  = angular AGV velocity (rad/s) W = distance between two sprockets = 400mm Vr = velocity of right wheel (mm/s) Vl = velocity of left wheel (mm/s) 
 
 ### Electrical and Electronic Design of AGV system
