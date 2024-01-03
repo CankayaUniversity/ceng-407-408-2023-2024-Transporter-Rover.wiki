@@ -190,6 +190,11 @@ System Configuration
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_9.png)
 V= linear AGV velocity (mm/s)  = angular AGV velocity (rad/s) W = distance between two sprockets = 400mm Vr = velocity of right wheel (mm/s) Vl = velocity of left wheel (mm/s) 
 
+### Electrical and Electronic Design of AGV system
+Circuit boards (BDK for short, PCB[IV]) are plates made of separated insulating materials containing conductive (conductors are copper) paths and islands to mount electronic circuit elements and soldered inside sections between the surfaces.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/WhatsApp%20G%C3%B6rsel%202024-01-04%20saat%2001.13.55_d408d743.jpg)
+
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
 * [2] H. Mart´ınez-Barbera and D. Herrero-P ´ erez, “Autonomous navigation of ´ an automated guided  vehicle in industrial environments,” Robotics and Computer-Integrated Manufacturing, vol. 26, no. 4, pp. 296–311, 2010.
