@@ -314,6 +314,43 @@ This article provides a brief introduction to lithium-ion battery technology, di
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/WhatsApp%20G%C3%B6rsel%202024-01-04%20saat%2001.32.38_9f7b2661.jpg)
 
+### WHAT IS LITHIUM-ION BATTERY?
+
+Rechargeable batteries are commonly known as secondary batteries. They are electrochemical cells that can be recharged and reused after discharge. Table 1 below provides a general comparison of lithium-ion batteries with other secondary batteries such as silver-zinc, nickel-zinc, and nickel-hydrogen, highlighting their advantages and disadvantages [X].
+
+## Advantages:
+
+* Maintenance-free due to a sealed cell design.
+* Long lifespan.
+* Wide operating temperature range.
+* Extended shelf life.
+* Rapid charging capability.
+* High-power discharge capacity.
+* High energy efficiency.
+* High specific energy and energy density.
+* Lack of memory effect.
+## Disadvantages:
+
+* Cost.
+* Degradation at high temperatures.
+* Requirement for protective circuits.
+* Capacity loss or thermal degradation due to overcharging.
+
+***
+| Advantages | School ID |
+| --- | --- |---|
+| `Sealed cell design, requiring no maintenance` | `Higher cost` | 
+| `Long lifespan` |  `Degradation at high temperatures'  |
+| `Wide operating temperature range` |  `Need for protective circuits`  |
+| `Extended shelf life` |  `Capacity loss or thermal degradation due to overcharging`  |
+| `Rapid charging capability` |   
+| `High-power discharge capacity` | 
+| `High energy efficiency` |
+| `High specific energy and energy density` | 
+| `Lack of memory effect` |  
+***
+Table X: Advantages and Disadvantages of Rechargeable Lithium-Ion Batteries
+
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
 * [2] H. Mart´ınez-Barbera and D. Herrero-P ´ erez, “Autonomous navigation of ´ an automated guided  vehicle in industrial environments,” Robotics and Computer-Integrated Manufacturing, vol. 26, no. 4, pp. 296–311, 2010.
