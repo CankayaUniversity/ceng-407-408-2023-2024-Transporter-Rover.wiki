@@ -19,4 +19,5 @@ sequences. It also allows us to use the mapping created by the tool with the ROS
 downward camera. It is used to detect QR codes fixed to the ground. The AGV poses in the absolute 
 reference frame. The QR we detect leads to the most accurate result with the virtual shipping area 
 we create ROS software and image processing
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_2.png)
