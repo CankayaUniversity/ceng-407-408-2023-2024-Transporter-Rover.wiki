@@ -425,5 +425,15 @@ Robotics Automation Mag., Mar. 1997.
 * [24] Design and Control of Material Transport System for Automated Guided Vehicle, Wu Xing, Lou Peihuang, Cai Qixiang, Zhou Chidong, Shen ke, Jin chen College of Mechanical and Electrical Engineering Nanjing University of Aeronautics and Astronautics Nanjing, P. R. China,2012.
 * [25] https://cdn.t3kys.com/media/upload/userFormUpload/brsVjKcxuF4eWPb0xGMyaXzDa1KKAsmu.pdf.
 * [26] Design and Development of an Automated Guided Vehicle for Educational Purposes, Khosro Bijanrostami Submitted to the Institute of Graduate Studies and Research in partial fulfillment of the requirements for the Degree of Master of Science in Mechanical Engineering Eastern Mediterranean University September 2011 Gazimağusa, North Cyprus
+* [27]. Yoshio, M., Brodd, R.J. and Kozawa, A., 2009. Lithium-Ion Batteries:Science and Technologies, Springer Science and Business Media, Newyork, USA, pp. 1-7.
+* [28] Hackney, S.A. and Kumar, R.V., 2010. High Energy Density Lithium Batteries, Wiley-VCH Verlag GmbH, Weinheim, pp. 70-73.
+* [29] Linden, D. and Reddy, T.B., 2002. Handbook of Batteries, Third Eddition, McGraw-Hill, Bölüm 22 ve 35.
+* [30] Ozawa, K., 2009. Lithium Ion Rechargeable Batteries, Wiley-VCH Verlag GmbH, Weinheim, pp. 5-8.
+* [31] Nazri, G.A. and Pistoia, G., 2009. Lithium Batteries: Science and Technology, Springer Science and Business Media, Newyork, pp. 8-11.
+* [32] Uysal, M., Karslıoğlu, R., Guler M.O., Alp, A. and Akbulut, H., 2009. Rod and wire like morphologies of thin oxide developed with plasma oxidation after electro deposition, Materials Letters, 63, 422-424.
+* [33] Walter, A., Schalkwijk, V. and Scrosati, B., 2002. Advances in Lithium-Ion Batteries, Kluwer Academic/ Plenum Publishers, New York, pp. 30-42.
+* [34] Besenhard, J.O., 2008. Handbook of Battery Materials, John Wiley & Sons, pp. 50-72.
+* [35] Dahlin, G.R. and Strom, K.E., 2010. Lithium Batteries:Research, Technology and Applications, Nova Science Pub Incorporated, pp. 32-51
+* [36] http://search.usa.gov/search?utf8=&affiliate=web-sdmg-uspto.gov&query=lithium+ion+battery&go=Go, ziyaret tarihi: 6.5.2012.
 ***
 
