@@ -198,7 +198,7 @@ Materials like copper-clad laminates, where copper is bonded to materials such a
 V= linear AGV velocity (mm/s)  = angular AGV velocity (rad/s) W = distance between two sprockets = 400mm Vr = velocity of right wheel (mm/s) Vl = velocity of left wheel (mm/s) 
 
 ### Electrical and Electronic Design of AGV system
-Circuit boards (BDK for short, PCB[IV]) are plates made of separated insulating materials containing conductive (conductors are copper) paths and islands to mount electronic circuit elements and soldered inside sections between the surfaces.
+Circuit boards (BDK for short, PCB[IX]) are plates made of separated insulating materials containing conductive (conductors are copper) paths and islands to mount electronic circuit elements and soldered inside sections between the surfaces.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/WhatsApp%20G%C3%B6rsel%202024-01-04%20saat%2001.13.55_d408d743.jpg)
 
@@ -304,6 +304,13 @@ The fundamental static and dynamic industrial applications of power electronics,
 ***
 
 Additionally, Power Electronics is extensively integrated into interdisciplinary fields such as Industrial Automation, Mechatronics, and Robotics.
+
+### LITHIUM ION BATTERY TECHNOLOGY
+Research and development activities on secondary (rechargeable) lithium-ion batteries are gaining increasing significance due to the growing demand for portable electric and electronic devices, as well as the rising importance of electric cars in the transportation sector. Lithium-ion batteries, with their high energy density and non-toxic nature, have become preferred choices for mobile phones, laptops, small household appliances, and are favored by environmentally conscious designers and consumers due to their low CO2 emission levels.
+
+In the past, lithium-ion batteries, commonly used in portable household appliances, have seen their importance rise with the increasing need for energy storage systems amidst diminishing energy resources. This trend is expected to further escalate with the increasing production of electric cars in the near future.
+
+This article provides a brief introduction to lithium-ion battery technology, discussing its history and the research and development efforts that have been undertaken.
 
 
 
