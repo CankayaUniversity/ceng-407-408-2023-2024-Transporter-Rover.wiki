@@ -409,6 +409,79 @@ Understanding the state of charge from the terminal voltage makes charging lithi
 
 However, there are two crucial points to consider during charging and discharging. Firstly, fully charged and fully discharged terminal voltage values are critical. While charging, the battery is not fully charged at 4.20V terminal voltage, and if it exceeds the maximum terminal voltage allowed for these batteries, which is 4.26V, it can catch fire. Similarly, if it drops below 3V, it can be damaged beyond repair. The second point is a bit more complex: Suppose we need a battery for our laptop with a nominal voltage of 7.4V. We can achieve this by connecting two lithium-ion batteries in series. When charging and discharging these batteries, looking only at the total voltage, we can see that the battery works normally for a while, but as we charge and discharge it, it begins to deteriorate. This is because the capacities of the two batteries connected in series are not equal. As we charge and discharge the battery, the battery with lower capacity reaches its maximum terminal voltage of 4.26V earlier. Since the battery with larger capacity is still less full at that time, its terminal voltage is lower. When the total voltage reaches the maximum value of 2×4.26 = 8.52V, the battery with smaller capacity exceeds its maximum terminal voltage and gets damaged. Therefore, in applications where a high voltage is created by connecting a large number of lithium-ion batteries in series (such as electric cars), circuits are placed on each battery terminal to monitor the voltage and eliminate excess current if necessary. This may require quite complex systems, and it is one of the challenges in designing electric vehicles. There is such a device in the batteries of your mobile phone and computer, and the battery has more than two terminals to allow the phone to communicate with this device.
 
+### Software part of the AGV system
+## Collision Avoidance
+The collision avoidance system implemented in the autonomous warehouse robot is a
+sophisticated integration of sensor technologies and dynamic trajectory adjustments. Utilizing a
+combination of ultrasonic and infrared sensors, the robot continuously scans its environment to detect
+both fixed and moving obstacles. These sensors have proven effective in various studies. When an
+obstacle is detected, the robot's algorithms calculate the optimal path adjustment, allowing it to
+either maneuver around the obstacle or come to a complete stop. This real-time response ensures the
+safety of the robot and the goods it transports, minimizing the risk of collisions in the dynamic
+warehouse setting.
+
+## Line Tracking Management
+The robot's navigation is primarily based on a robust line tracking system. Algorithms
+continuously analyze the feedback from line sensors to ensure the robot stays on the designated
+path. In cases where the line is interrupted or deviates due to unforeseen circumstances, the robot
+employs advanced algorithms to autonomously re-establish the correct path. This capability
+enables the robot to navigate reliably even in situations where the lines may be partially obscured
+or distorted.
+
+## Dynamic Path Planning
+To adapt to unforeseen obstacles or changes in the warehouse layout, the autonomous
+robot employs dynamic path planning algorithms. These algorithms continuously analyze the
+surroundings, taking into account real-time data from sensors. By calculating alternative routes,
+the robot can efficiently navigate around obstacles and optimize its path to reach its destination in
+the most time-effective manner. This adaptability is crucial for the robot's efficiency in a dynamic
+and evolving warehouse environment.
+
+## Image Processing for Parking
+Upon reaching the delivery or charging point, the robot utilizes advanced image processing
+techniques for optimal parking. Equipped with cameras, the robot captures images of its
+surroundings and analyzes them to identify the most suitable parking area. This involves
+recognizing the available space, avoiding other objects or robots, and ensuring a secure and
+efficient parking maneuver. This image processing capability enhances the robot’s ability to
+operate seamlessly within the warehouse infrastructure.
+
+## Object Recognition and Waiting State
+For safety during the waiting state between objects or vehicles, the robot incorporates
+sophisticated object recognition capabilities. These capabilities allow the robot to identify and
+differentiate between various objects, ensuring that it parks in a secure location. The waiting state
+is initiated when the robot is positioned between two objects or vehicles, providing a safe and
+strategic location within the warehouse. This proactive safety measure prevents potential
+collisions during idle periods.
+
+## Emergency Stop Mechanism
+As a fail-safe measure, the autonomous robot is equipped with a rapid emergency stop
+mechanism. In the event of critical errors, system malfunctions, or unforeseen circumstances
+jeopardizing safety, the robot can execute an immediate emergency stop. This halts all
+movements, preventing potential accidents or damage to the robot, goods, or surrounding
+infrastructure. The emergency stop mechanism aligns with industry standards for safety in
+autonomous systems.
+
+## Conclusion
+In the context of our autonomous warehouse robot project, where open computing
+environments play a pivotal role, the inherent susceptibility to diverse security threats necessitates a
+comprehensive understanding of potential risks. This paper has undertaken a survey of security threats
+prevalent in such systems, shedding light on the challenges that can impede the seamless operation of
+our autonomous robot. Additionally, we have delved into an exploration of prominent protection
+mechanisms devised to counteract these threats.
+Our investigation reveals a myriad of proposed techniques; however, it is crucial to acknowledge
+that not all of these solutions are equally practical within the dynamic landscape of autonomous
+warehouse robotics. Striking a balance between robust security measures and operational feasibility
+poses a continual challenge in the implementation of protection mechanisms.
+Despite the strides made in security research, it is evident that there is still work to be done.
+Remaining security issues must be satisfactorily addressed to ensure the widespread acceptance and
+realization of the full potential of autonomous warehouse robotics. The dynamic and unpredictable
+nature of warehouse environments demands adaptive and resilient security solutions.
+As we progress with our autonomous warehouse robot project, it becomes increasingly apparent
+that ongoing research is imperative. Only through a commitment to innovation and continuous
+improvement can we fortify our system against emerging threats, ensuring not only the safety and
+security of the robot but also facilitating its seamless integration into warehouse operations. In this
+pursuit, our project aligns with the broader goal of advancing the mobile agent paradigm and
+contributing to the evolution of autonomous systems in open computing environments.
+
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
 * [2] H. Mart´ınez-Barbera and D. Herrero-P ´ erez, “Autonomous navigation of ´ an automated guided  vehicle in industrial environments,” Robotics and Computer-Integrated Manufacturing, vol. 26, no. 4, pp. 296–311, 2010.
@@ -470,5 +543,13 @@ Robotics Automation Mag., Mar. 1997.
 * [34] Besenhard, J.O., 2008. Handbook of Battery Materials, John Wiley & Sons, pp. 50-72.
 * [35] Dahlin, G.R. and Strom, K.E., 2010. Lithium Batteries:Research, Technology and Applications, Nova Science Pub Incorporated, pp. 32-51
 * [36] http://search.usa.gov/search?utf8=&affiliate=web-sdmg-uspto.gov&query=lithium+ion+battery&go=Go, ziyaret tarihi: 6.5.2012.
+* [37] https://www.sciencedirect.com/science/article/abs/pii/S1369847818301414,
+* [38] https://www.sciencedirect.com/science/article/abs/pii/S0968090X18302134
+* [39] M. Gerdts, S. Karrenberg, B. Mueller-Bessler, G. Stock, '‘Generating locally optimal trajectories for an
+automatically driven car’' Optimization and Engineering (2009)
+* [40] J. Alonso et al. Cartography for cooperative manoeuvres: autopia’s new cartography system for
+cooperative manoeuvres among autonomous vehicles Journal of Navigation (2011)
+* [41] https://www.ijcai.org/Proceedings/77-2/Papers/002.pdf
+
 ***
 
