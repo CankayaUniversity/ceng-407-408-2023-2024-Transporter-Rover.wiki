@@ -349,8 +349,30 @@ Rechargeable batteries are commonly known as secondary batteries. They are elect
 | `High energy efficiency` | |
 | `High specific energy and energy density` |  |
 | `Lack of memory effect` |   |
-Table X: Advantages and Disadvantages of Rechargeable Lithium-Ion Batteries
 ***
+Table X: Advantages and Disadvantages of Rechargeable Lithium-Ion Batteries
+
+
+### Working Principle of Lithium-Ion Battery:
+
+In rechargeable lithium-ion batteries, cells, responsible for generating and storing energy like in other battery systems, consist primarily of three main components: anode, cathode, and electrolyte. These components play crucial roles in the overall functionality of the battery.
+
+The anode serves as the negative electrode, while the cathode functions as the positive electrode. Positive electrodes typically consist of metal oxides with tunnel or layered structures (LiMOx). On the other hand, negative electrode materials exhibit layered structures. These structures enable the mutual exchange of Li ions between the positive and negative electrodes during the charge and discharge of the cell/battery. This displacement is defined as a topotactic reaction.
+
+In this reaction, the active materials in the anode and cathode host lithium, which moves as a guest from one electrode to another. Figure XI provides a schematic representation of a lithium-ion cell and the reactions occurring at the negative and positive electrodes (Table XI).
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/WhatsApp%20G%C3%B6rsel%202024-01-04%20saat%2001.06.41_38b397c2.jpg)
+
+
+### How Lithium-Ion Batteries Are Charged and Discharged?
+
+Firstly, let's define some terms: "Capacity" indicates the maximum amount of energy a battery can store and is given in Ampere-hours (Ah); for example, a 10Ah battery can provide a current of 10 Amperes for 1 hour or 1 Ampere for 10 hours. The "state of charge" reflects how much capacity of the battery has been filled. "Nominal voltage" indicates the voltage a fully charged battery provides under normal conditions. "Terminal voltage" is the voltage the battery provides at a specific moment. A notable characteristic of lithium-ion batteries is that their state of charge is related to the terminal voltage, allowing us to estimate the state of charge by measuring the terminal voltage. Lastly, the manufacturer's specified "current constant" (C) is used as an indicator of the battery's instantaneous power, representing how quickly the battery can be discharged or the maximum instantaneous current it can deliver. For instance, a 1C battery can be discharged from full to empty in 1 hour, while the commonly available 45C batteries on the market can be discharged in approximately 1.5 minutes. A 5000mAh 45C battery can deliver a current of 225 Amperes, which is a significant power that can have serious consequences if not handled carefully.
+
+Charging currents range from 0.5C to 2C, while the capacity of the battery and the current constant are largely independent of each other.
+
+Understanding the state of charge from the terminal voltage makes charging lithium-ion batteries relatively straightforward. To charge the battery, a constant current of 1C is applied until the battery reaches its "maximum terminal voltage." Once this voltage is reached, the voltage is stabilized, and the current is allowed to decrease slowly until the battery is fully charged.
+
+However, there are two crucial points to consider during charging and discharging. Firstly, fully charged and fully discharged terminal voltage values are critical. While charging, the battery is not fully charged at 4.20V terminal voltage, and if it exceeds the maximum terminal voltage allowed for these batteries, which is 4.26V, it can catch fire. Similarly, if it drops below 3V, it can be damaged beyond repair. The second point is a bit more complex: Suppose we need a battery for our laptop with a nominal voltage of 7.4V. We can achieve this by connecting two lithium-ion batteries in series. When charging and discharging these batteries, looking only at the total voltage, we can see that the battery works normally for a while, but as we charge and discharge it, it begins to deteriorate. This is because the capacities of the two batteries connected in series are not equal. As we charge and discharge the battery, the battery with lower capacity reaches its maximum terminal voltage of 4.26V earlier. Since the battery with larger capacity is still less full at that time, its terminal voltage is lower. When the total voltage reaches the maximum value of 2×4.26 = 8.52V, the battery with smaller capacity exceeds its maximum terminal voltage and gets damaged. Therefore, in applications where a high voltage is created by connecting a large number of lithium-ion batteries in series (such as electric cars), circuits are placed on each battery terminal to monitor the voltage and eliminate excess current if necessary. This may require quite complex systems, and it is one of the challenges in designing electric vehicles. There is such a device in the batteries of your mobile phone and computer, and the battery has more than two terminals to allow the phone to communicate with this device.
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
