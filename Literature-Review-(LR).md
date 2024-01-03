@@ -182,7 +182,7 @@ In order to execute the retrieving and depositing behaviors required in the long
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_9.png)
 
-### V.MANUFACTURING PROCESS 
+### IX.MANUFACTURING PROCESS 
 The manufacturing process of the vehicle involves five distinct components. The initial phase focuses on crafting the outer shell, employing sheet metal plates for the exoskeleton. These plates are meticulously cut to the required size and shaped using a bending method. Subsequently, the shaped pieces are welded together, resulting in the completion of the exoskeleton. Moving on to the second aspect, the vehicle skeleton incorporates aluminum sigma profiles. These profiles are cut to specified dimensions and interconnected using apparatus, forming the essential framework. The third component encompasses the production of in-wheel motors and passive wheels responsible for mobility, designed in accordance with the Digital Twin specifications and fortified with epoxy, hydrophobic spray, and tubing for sealing. The fourth facet pertains to the carrier system, constructed from iron profiles and sheet metal plates. The iron profiles are cut, melted together, and welded, while the sheet metal undergoes cutting, bending, and welding processes before the two sections are merged. Finally, the fifth part involves the creation of the lift system and the conveyor belt system. The lift system incorporates iron profiles and sheet metal plates, fused through welding, while the conveyor belt system integrates iron profiles, pulleys, belts, and bearings, providing efficient movement facilitated by the fusion-welded pulleys and strategically placed bearings. This comprehensive process ensures the meticulous fabrication of each integral component, culminating in the production of a fully functional vehicle. [25]
 System Configuration
  The configuration of the vehicle forces is shown in figure IV. It is seen that the two sprockets in the middle of the AGV are driving wheels, which are actuated separately by two DC motors. So there are two trajectories of line and arc for this kind of AGV. The center of linking line between two driving wheels is the kinematics origin of AGV. [26] Design and Development of an Automated Guided Vehicle for Educational Purposes, Khosro Bijanrostami Submitted to the Institute of Graduate Studies and Research in partial fulfillment of the requirements for the Degree of Master of Science in Mechanical Engineering Eastern Mediterranean University September 2011 Gazimağusa, North Cyprus
@@ -207,6 +207,15 @@ Plated through-holes, commonly known as vias, are holes that facilitate connecti
 Printed Circuit Board (PCB) design is typically done using computer programs. Well-known PCB design software includes OrCad, Proteus (ISIS and ARES), Protel, and PCAD. Considerations in PCB design include trace spacing, via widths, placement of bypass capacitors, positioning of radio frequency-emitting components to minimize interference with integrated circuit elements, isolation using a Faraday cage if needed, and the separation of digital and analog ground planes.
 
 Materials like copper-clad laminates, where copper is bonded to materials such as fiberglass, are known as copper-clad FR4. The circuit schematic is transferred onto this material in the form of a thin film. Using a resistive ink or similar substance, conductive paths are drawn on the board, outlining the desired circuitry. The board is then exposed to a specialized acid mixture that selectively removes exposed copper, leaving behind the protected traces. After washing off the remaining ink layer, the circuit board is ready for use.
+
+### x.POWER ELECTRONICS DEFINITION
+
+Power electronics is a branch of science that primarily focuses on controlling the energy supplied to a load and transforming different forms of energy. It is a highly attractive and significant discipline within Electrical Engineering. Power electronics requires a fundamental understanding of Mathematics, Circuit Theory, and Electronic principles.
+
+Power electronics is one of the most crucial branches in the rapidly expanding electronic sector.
+Initially confined to industrial applications, power electronics circuits and devices have now extended beyond industry boundaries, entering households, offices, and vehicles in today's world.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/temelyap%C4%B1.jpg)
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
