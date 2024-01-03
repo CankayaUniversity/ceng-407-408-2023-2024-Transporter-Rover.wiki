@@ -10,4 +10,13 @@
 | `Mustafa Furkan EROĞLU` | 201817252 | MECE |
 ***
 ### Abstract
-This research provides a detailed exploration of fundamental features within the autonomous warehouse robot project, specifically in the domain of warehouse automation. The primary objective is to enhance warehouse operations through a targeted focus on key capabilities, including line tracking, obstacle avoidance, and efficient charging and parking management. To achieve this objective, a comprehensive analysis of literature studies in related subjects was conducted, evaluating significant scientific contributions within this field.
+Used to transport bulky and heavy items in the warehouse. We started this project to increase such 
+Industry 4.0 examples and produce such products in our country. To ensure the safe operation of 
+AGV, this article introduces a visual surveillance system by taking full advantage of it. Measurements 
+from forward and downward cameras. Especially the AGV we will use in the front camera estimates 
+their position and attitudes by following landmarks in the detected environment. advanced image 
+sequences. It also allows us to use the mapping created by the tool with the ROS software. Also, 
+downward camera. It is used to detect QR codes fixed to the ground. The AGV poses in the absolute 
+reference frame. The QR we detect leads to the most accurate result with the virtual shipping area 
+we create ROS software and image processing
+![](https://hizliresim.com/k8uaf63)
