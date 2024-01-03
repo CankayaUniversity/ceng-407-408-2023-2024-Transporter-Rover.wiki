@@ -337,17 +337,18 @@ Rechargeable batteries are commonly known as secondary batteries. They are elect
 * Capacity loss or thermal degradation due to overcharging.
 
 ***
-| Advantages | School ID |
+###  Advantages and Disadvantages of Rechargeable Lithium-Ion Batteries
+| Advantages | Disadvantages |
 | --- | --- |---|
 | `Sealed cell design, requiring no maintenance` | `Higher cost` | 
 | `Long lifespan` |  `Degradation at high temperatures'  |
 | `Wide operating temperature range` |  `Need for protective circuits`  |
 | `Extended shelf life` |  `Capacity loss or thermal degradation due to overcharging`  |
-| `Rapid charging capability` |   
-| `High-power discharge capacity` | 
-| `High energy efficiency` |
-| `High specific energy and energy density` | 
-| `Lack of memory effect` |  
+| `Rapid charging capability` |    |
+| `High-power discharge capacity` |  |
+| `High energy efficiency` | |
+| `High specific energy and energy density` |  |
+| `Lack of memory effect` |   |
 ***
 Table X: Advantages and Disadvantages of Rechargeable Lithium-Ion Batteries
 
