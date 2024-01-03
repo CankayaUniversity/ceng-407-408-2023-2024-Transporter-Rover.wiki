@@ -312,7 +312,7 @@ In the past, lithium-ion batteries, commonly used in portable household applianc
 
 This article provides a brief introduction to lithium-ion battery technology, discussing its history and the research and development efforts that have been undertaken.
 
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/WhatsApp%20G%C3%B6rsel%202024-01-04%20saat%2001.32.38_9f7b2661.jpg)
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
