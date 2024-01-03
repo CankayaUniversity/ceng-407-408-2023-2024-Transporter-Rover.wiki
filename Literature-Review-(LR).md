@@ -59,3 +59,77 @@ optimized in the modified graph optimization framework. The contributions of thi
 summarized as follows.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_1.png)
+
+Automation of storage facility and management has made a new generation of industries that 
+primarily focusses on automated goods transportation in storage facilities, live shipment tracking, 
+automated dispatch, and merchant resource management. 
+A Warehouse management system must satisfy the following: 
+• To decrease the time of storage retrieval inside very large storage facilities. 
+• To minimize the storage space to accommodate more goods in smallest possible storage area 
+[9],[10]. 
+• To decrease the time to take a product from placing order by a consumer to delivery of the order to 
+consumer. 
+• To increase the sales and operations capability of a storage facility [11]. 
+• To observe the current trading environment and to pull insights of the consumer behavior there by 
+increasing sales and generating profits. 
+• To perfectly synchronize IT infrastructure and real time data analytics.
+To continuously operate the storage facility and handle huge loads of goods and products, shifting to 
+an automated robotic solution increases the chance of faster manipulation and transport of goods, 
+faster dispatching, and faster processing time [12],[13]. To increase the capacity of a warehouse to 
+withhold a huge stock either the area of the warehouse needs to be enormous, or stocks must be 
+piled up on one another. This results in low space for human controlled vehicles inside the 
+warehouse to move the stock to one place to another which sometimes leads to congestion and jams 
+there by clogging up entire orders and halting the dispatch process. This problem can be efficiently 
+solved by automated robotic warehouse transport bots which are controlled by sophisticated 
+algorithms and technologies like data acquisition, software synchronization, job scheduling, real time 
+updates and inter robot communication and positioning systems that periodically adapt to the 
+warehouse operation procedure and can be changed and modified by humans when needed [14].
+### II. RELATED WORKS;
+Proposed high-performance autonomous Inventory MAV for operation in warehouses. BLUE 
+Navigates warehouse aisles and detects placed stock on shelves with a multi-mode sensor 
+installation including one RFID reader and two high-resolution cameras. [15] Proposed a method for 
+extracting deviation of AGV navigation path based on chromaticity threshold segmentation. This 
+method adopts the idea of pre-closed-loop control, realizing AGV’s path automatic tracking, key 
+point turning, automatic driving, and recognition of the navigation line laid on the ground through 
+the path tracking controller. However, in factories or workshops with a single scene, there exist 
+problems such as significant changes in lighting and excessive brightness or darkness, which result in
+issues with setting the chromaticity threshold and consequently lead to the failure of AGV’s 
+navigation system and erroneous path planning.[16] proposed a Spatial Convolutional Neural 
+Network (SCANN) to detect lanes by replacing layer-to-layer convolution in traditional feature maps 
+with spatial slice-to-slice convolution, thereby transmitting information between rows and columns 
+of pixels. However, the overall time complexity increases and real-time performance decreases, 
+making it difficult to quickly identify whether there are anomalies in the AGV’s driving process. [17]
+Proposed an efficient lane detection algorithm based on iterative search and Ransac curve fitting, 
+which improves the robustness of the vehicle navigation system. However, in environments where 
+the color characteristics between the lane and the background are not distinct, such as AGV 
+workshops or factories, the reliability of AGV navigation is reduced. [18] Using visual detection 
+technology to detect the motion status (position, attitude, velocity) of AGV can quickly identify 
+whether the AGV system has anomalies. Existing detection methods are mostly based on the firstperson view, which results in long-term error accumulation and does not consider the impact of 
+occlusion and lighting changes in factory environments on detection, leading to low detection 
+accuracy. At the same time, the downward-facing camera has a limited field of view and can only 
+capture a limited range of images, resulting in distortion in capturing image details.
+### III. SYSTEM MODEL;
+This paper designs the AGV surveillance system by fusing the forward-looking and downward-looking 
+visual measurements. The downward camera detects the QR codes pasted on the AGV running 
+paths. The 2D positions and orientations relative to the global frame of the digital workshop could be 
+estimated. Besides, the forward-looking images are also exploited to estimate the AGV poses in the 
+optimization framework. Our method firstly performs the initialization on the parameters: the frame 
+transformation matrix TCF CD between the forward-looking camera frame (short as CF frame) and 
+downward-looking camera frame (short as CD frame), and the initial 3D points pw 1, pw 2, ···, pw M 
+using the Maximum-A Posteriori alignment strategy. After the initialization, the AGV surveillance will 
+be split into tracking thread and local mapping thread. The tracking thread will yield the initial AGV 
+poses and the captured 3D points. The local mapping thread will update these estimates in the graph 
+optimization manner. It should be noted that the downward camera captures the QR info and 
+estimate the AGV positions more accurately, but the QR codes are merely available intermittently 
+(i.e., there is a certain distance between the adjacent QR codes). Comparably, the forward-looking 
+visual sensor could constantly collect the forward image sequences while the AGV is running, though 
+the presence of long-term drifts.
+Figure 3 shows a material handling system for an indoor factory considered in this paper with a 
+square area of D^area[m] on one side having multiple obstacles (such as walls, shelves, pillars, etc.). 
+The communication system consists of a single BS multiple AGVs, which are indexed by i, where i ∈ I 
+and I = {1, 2, . . . , I}. BS and multiple obstacles are fixed and placed as shown in Fig. 3. The twodimensional location of BS is expressed by u^bs = [x^bs [m], y^bs [m]] ^⊤ and the height of BS 
+antenna is denoted by H^bs [m]. The two-dimensional locations of multiple obstacles are 
+represented by a set U^obs. Each AGV travels to its allocated destination to transport materials and 
+goods during a simulation time T^sim [sec]. The two-dimensional location of AGV i at time t, where t 
+∈ [0, T^sim], is represented by ui(t) and the antenna height of AGV i is denoted by Hi [m]. This paper 
+assumes AGV i follow the motion equation given as follows [19]:
