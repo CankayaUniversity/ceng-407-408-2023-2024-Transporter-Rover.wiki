@@ -166,7 +166,8 @@ follows.
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and 
 * reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17, 
 * no. 12, pp. 7968– 7979, 2021.
-
 * [2] H. Mart´ınez-Barbera and D. Herrero-P ´ erez, “Autonomous navigation of ´ an automated guided 
 * vehicle in industrial environments,” Robotics and Computer-Integrated Manufacturing, vol. 26, no. 4, 
 * pp. 296–311, 2010.
+***
+
