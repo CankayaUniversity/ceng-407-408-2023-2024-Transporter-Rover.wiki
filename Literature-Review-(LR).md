@@ -349,8 +349,8 @@ Rechargeable batteries are commonly known as secondary batteries. They are elect
 | `High energy efficiency` | |
 | `High specific energy and energy density` |  |
 | `Lack of memory effect` |   |
-***
 Table X: Advantages and Disadvantages of Rechargeable Lithium-Ion Batteries
+***
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
