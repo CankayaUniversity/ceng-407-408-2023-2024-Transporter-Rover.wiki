@@ -300,7 +300,11 @@ The fundamental static and dynamic industrial applications of power electronics,
 * Electric Transportation and Electric Vehicle Systems.
 * Space and Military Vehicle Systems.
 * Earth Excavation and Mining Systems.
+
+***
+
 Additionally, Power Electronics is extensively integrated into interdisciplinary fields such as Industrial Automation, Mechatronics, and Robotics.
+
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
