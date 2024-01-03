@@ -177,12 +177,12 @@ This design approach increases the strength of the system and as a result the sy
 Motors The motor of AGV generally is mounted with an encoder in order to measure the distance of path. The motor type which are used in AGV are named as Geared DC motor, brushless DC motor, servo motor. these motors are selected based on their impacts on flexibility and accuracy of AGV movement. Drive mode is divided into single wheel drive, differential drive and omnidirectional drive. Single wheel drive means a driving wheel have the function of walking and steering and two driven wheels are fixed. Differential drive has two drive wheels that use the speed difference to realize rotation. Omnidirectional drive is much more flexible. With two driving and rotatable wheels, both parallel movement and differential drive function are available [22].
 ###  VIII.LOAD TRANSFER METHODOLOGY 
 Unit load AGV has many kinds of decks (e.g. lift, roller, chain, etc) to transport materials. In the consideration of the transfer requirements of automobile assembly production lines, we suggest a material transport control methodology to locate AGV beside the load stand accurately and retrieve and deposit the pallet automatically. [23].
-### IV.LOAD-TRANSFER MECHANISM DESIGN 
+### IX.LOAD-TRANSFER MECHANISM DESIGN 
 In order to execute the retrieving and depositing behaviors required in the long-travel materials transport process, a bothside three-level push-pull load-transfer mechanism is designed. This mechanism contains a lifting module and a translational module, as shown in Fig.VIII[23].
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_9.png)
 
-### IX.MANUFACTURING PROCESS 
+### X.MANUFACTURING PROCESS 
 The manufacturing process of the vehicle involves five distinct components. The initial phase focuses on crafting the outer shell, employing sheet metal plates for the exoskeleton. These plates are meticulously cut to the required size and shaped using a bending method. Subsequently, the shaped pieces are welded together, resulting in the completion of the exoskeleton. Moving on to the second aspect, the vehicle skeleton incorporates aluminum sigma profiles. These profiles are cut to specified dimensions and interconnected using apparatus, forming the essential framework. The third component encompasses the production of in-wheel motors and passive wheels responsible for mobility, designed in accordance with the Digital Twin specifications and fortified with epoxy, hydrophobic spray, and tubing for sealing. The fourth facet pertains to the carrier system, constructed from iron profiles and sheet metal plates. The iron profiles are cut, melted together, and welded, while the sheet metal undergoes cutting, bending, and welding processes before the two sections are merged. Finally, the fifth part involves the creation of the lift system and the conveyor belt system. The lift system incorporates iron profiles and sheet metal plates, fused through welding, while the conveyor belt system integrates iron profiles, pulleys, belts, and bearings, providing efficient movement facilitated by the fusion-welded pulleys and strategically placed bearings. This comprehensive process ensures the meticulous fabrication of each integral component, culminating in the production of a fully functional vehicle. [25]
 System Configuration
  The configuration of the vehicle forces is shown in figure IV. It is seen that the two sprockets in the middle of the AGV are driving wheels, which are actuated separately by two DC motors. So there are two trajectories of line and arc for this kind of AGV. The center of linking line between two driving wheels is the kinematics origin of AGV. [26] Design and Development of an Automated Guided Vehicle for Educational Purposes, Khosro Bijanrostami Submitted to the Institute of Graduate Studies and Research in partial fulfillment of the requirements for the Degree of Master of Science in Mechanical Engineering Eastern Mediterranean University September 2011 Gazimağusa, North Cyprus
@@ -208,7 +208,7 @@ Printed Circuit Board (PCB) design is typically done using computer programs. We
 
 Materials like copper-clad laminates, where copper is bonded to materials such as fiberglass, are known as copper-clad FR4. The circuit schematic is transferred onto this material in the form of a thin film. Using a resistive ink or similar substance, conductive paths are drawn on the board, outlining the desired circuitry. The board is then exposed to a specialized acid mixture that selectively removes exposed copper, leaving behind the protected traces. After washing off the remaining ink layer, the circuit board is ready for use.
 
-### x.POWER ELECTRONICS DEFINITION
+### xI.POWER ELECTRONICS DEFINITION
 
 Power electronics is a branch of science that primarily focuses on controlling the energy supplied to a load and transforming different forms of energy. It is a highly attractive and significant discipline within Electrical Engineering. Power electronics requires a fundamental understanding of Mathematics, Circuit Theory, and Electronic principles.
 
@@ -216,6 +216,91 @@ Power electronics is one of the most crucial branches in the rapidly expanding e
 Initially confined to industrial applications, power electronics circuits and devices have now extended beyond industry boundaries, entering households, offices, and vehicles in today's world.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/temelyap%C4%B1.jpg)
+### POWER ELECTRONICS: APPLICATIONS AND INDUSTRIAL USAGE
+
+### POWER ELECTRONICS SYSTEM:
+
+The fundamental structure of a power electronics system is illustrated in block form.
+As depicted in the figure, a power system consists of two main sections: the power circuit and the control circuit.
+
+### ## APPLICATION AREAS OF POWER ELECTRONICS:
+
+## In Industry:
+
+* In energy transmission and distribution.
+* For motor control in various applications.
+* Automation of machinery.
+* Heating and cooling processes.
+* In production and assembly industries.
+* Power supply and control systems of various types.
+
+## In Buildings, Offices, and Homes:
+
+* Building automation systems.
+* In heating, cooling, ventilation, and security systems.
+* All office equipment.
+* Entertainment, sports, and gaming devices.
+* Medical devices.
+* Home appliances such as washing machines, dishwashers, refrigerators, air conditioners, vacuum cleaners, etc.
+
+**## In Transportation Vehicles:**
+
+* Power systems in aircraft and other air vehicles.
+* In railway and metro vehicles and ground systems.
+* Electronic systems in heavy vehicles like buses, trucks, and tractors.
+* Electrical power and control systems in automobiles.
+* In vehicles such as forklifts, mobile cranes, concrete mixers, etc.
+
+## In Agriculture and Livestock:
+
+* Automation and control in greenhouse systems.
+* Open-field irrigation and product control systems.
+* Automation of agricultural machinery.
+* Maintenance and automation in animal farming facilities such as poultry farms and barns.
+* Control of field and land cultivation, planting, and fertilization processes.
+* Applications in seed cultivation and seedling growth studies.
+### INDUSTRIAL APPLICATIONS OF POWER ELECTRONICS:
+The fundamental static and dynamic industrial applications of power electronics, along with other important industrial application areas, are outlined below.
+
+## Basic Static Applications:
+
+* Uninterruptible Power Supplies (UPS).
+* Switched-Mode Power Supplies (SMPS).
+* Resonant Power Supplies (RMPS).
+* Induction Heating (IH).
+* Electronic Ballasts (EB).
+* High Voltage DC Transmission (HVDC).
+* Static VAR Compensation (SVC).
+
+## Basic Dynamic Applications:
+
+* General DC Motor Control.
+* General AC Motor Control.
+* Control of Squirrel Cage (Short Circuit Rotor) Induction Motors.
+* Control of Wound Rotor (Slip Ring Rotor) Induction Motors.
+* Linear Induction Motor Control.
+* Synchronous Motor Control.
+* Universal Motor Control.
+* Stepper Motor Control.
+* Reluctance Motor Control.
+
+##  Other Significant Applications:
+
+* Lighting and Light Control Systems.
+* Heating and Cooling Systems.
+* Soldering and Welding Systems.
+* Melting and Hardening Systems.
+* Screening and Grinding Systems.
+* Elevator and Crane Systems.
+* Escalator and Conveyor Systems.
+* Pump and Compressor Systems.
+* Ventilation and Fan Systems.
+* Alternative Energy Source Systems.
+* Battery Charging and Energy Storage Systems.
+* Electric Transportation and Electric Vehicle Systems.
+* Space and Military Vehicle Systems.
+* Earth Excavation and Mining Systems.
+Additionally, Power Electronics is extensively integrated into interdisciplinary fields such as Industrial Automation, Mechatronics, and Robotics.
 
 ### References:
 * [1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17,  no. 12, pp. 7968– 7979, 2021.
