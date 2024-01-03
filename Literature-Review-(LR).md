@@ -22,6 +22,41 @@ we create ROS software and image processing
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_2.png)
 
+### What is the Transporter rover?
+In the dynamic realm of autonomous warehouse robotics, our innovative project stands as a
+beacon of technological advancement, seamlessly integrating cutting-edge functionalities to redefine
+the intricacies of logistics operations. Our autonomous warehouse robot is not merely a machine but a
+transformative solution designed to navigate the complexities of the warehouse environment, locate
+products, and orchestrate their efficient delivery to predetermined destinations. This embodiment of
+advanced technology and operational precision sets a new standard for warehouse management.
+At the heart of our autonomous warehouse robot lies a sophisticated line-following mechanism,
+meticulously engineered to trace predefined paths with unparalleled precision. This mechanism not
+only ensures the seamless pickup of products but also orchestrates their transportation with a
+choreographed finesse to designated delivery points. The synergy between technology and operational
+efficiency is the cornerstone of our project, reshaping the landscape of warehouse management. Upon
+the successful completion of a delivery mission, our autonomous warehouse robot engages in a
+strategic decision-making process. Dynamically calculating the nearest charging and parking points
+based on its current location, the robot showcases adaptability through advanced algorithms. The
+subsequent journey to these calculated points is guided by a state-of-the-art line tracking management
+system, allowing the robot to navigate effortlessly, even in the face of dynamic obstacles. The
+adaptability of our robot is further underscored in its response to obstacles, whether they are fixed
+structures or dynamic entities. In such scenarios, the robot exhibits a sophisticated level of agility,
+executing strategic maneuvers or temporarily halting until the obstruction is cleared. This proactive
+approach not only ensures the safety of transported goods but also contributes to the overall safety
+and efficiency of the warehouse environment. As our autonomous warehouse robot reaches the
+parking point, another layer of intelligent decision-making unfolds. Employing advanced image
+processing, the robot calculates the most suitable parking location, optimizing spatial utilization within
+the warehouse. This fusion of technology and efficiency ensures a seamless orchestration of operations,
+enhancing the overall warehouse management ecosystem. A distinctive feature of our project involves
+envisioning the robot entering a waiting state, strategically positioned between two objects or vehicles.
+This intentional pause is not just a functional aspect but a strategic operational decision. It facilitates
+3 the fluid flow of goods within the warehouse, contributing to an organized and efficient task flow that
+aligns with the dynamic nature of modern logistics. In summary, our autonomous warehouse robot
+project transcends the conventional boundaries of logistics, ushering in a new era of efficiency and
+precision. The amalgamation of advanced line-following mechanisms, intelligent decision-making
+processes, and adaptive responses to obstacles positions our robot as a transformative force, redefining
+the narrative of autonomous logistics in warehouse management.
+
 ### I. INTRODUCTION;
 Automated guided vehicle (AGV), It provides benefits in carrier loading. It is possible to travel along 
 the road. In warehouses [1], [2]. General scenarios of AGV Includes transportation of raw materials, 
