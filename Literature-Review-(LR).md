@@ -138,3 +138,19 @@ assumes AGV i follow the motion equation given as follows [19]:
 
 where vi(t) [m/sec], ωi(t) [rad/sec], θi(t) [rad] are the linear and angular velocities and the heading 
 direction of AGV i at time t. Furthermore, the velocity and acceleration are constrained as follows:
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_4.png)
+
+where V [m/sec], Ω[rad/sec], Av [m/sec2], Aω [rad/sec2] are maximum velocities and accelerations. 
+This paper assumes that each AGV communicates with BS, i.e., transmits sensing information and 
+images as it travels to its destination for material∆ handling.
+### IV. DOWNWARD CAMERA POSE ESTIMATION;
+In the warehouse, the array of QR codes is pasted regularly on the ground. Every QR code has a label 
+ID that is consistent to the global coordinate in the warehouse. If the downward camera scans the 
+QR code, the corresponding QR ID qri and the linear displacements on X-Y axes & the angular 
+displacement, i.e., {∆x, ∆y, ∆φ} will be computed. In this paper, it is assumed that the AGV is moving 
+on the planar ground. In other words, the AGV moves in the 3-DOF fashion, i.e., translations on X-Y 
+plane and rotations along the Z-axis. Given the i − th QR label qri, the corresponding QR code 
+coordinates (with reference to the building coordinate system) could also be derived, denoted by 
+{xqri, yqri , zqri }. Together with the relative displacements {∆x, ∆y, ∆φ} CD, the downward camera 
+positions {xCD, yCD , zCD } Win the world frame could be computed.
