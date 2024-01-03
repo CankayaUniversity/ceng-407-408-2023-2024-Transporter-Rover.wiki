@@ -159,3 +159,55 @@ positions {xCD, yCD , zCD } Win the world frame could be computed.
 
 Afterwards, the AGV body positions {xB, yB, zB}^W in the world frame could also be derived as 
 follows.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_6.png)
+
+### References:
+[1] H. Hu, X. Jia, K. Liu, and B. Sun, “Self-adaptive traffic control model with behavior trees and 
+reinforcement learning for agv in industry 4.0,” IEEE Transactions on Industrial Informatics, vol. 17, 
+no. 12, pp. 7968– 7979, 2021. 
+[2] H. Mart´ınez-Barbera and D. Herrero-P ´ erez, “Autonomous navigation of ´ an automated guided 
+vehicle in industrial environments,” Robotics and Computer-Integrated Manufacturing, vol. 26, no. 4, 
+pp. 296–311, 2010. 
+[3] X. Li, J. Wan, H.-N. Dai, M. Imran, M. Xia, and A. Celesti, “A hybrid computing solution and 
+resource scheduling strategy for edge computing in smart manufacturing,” IEEE Transactions on 
+Industrial Informatics, vol. 15, no. 7, pp. 4225–4234, 2019. 
+[4] A. Gao, R. R. Murphy, W. Chen, G. Dagnino, P. Fischer, M. G. Gutierrez, D. Kundrat, B. J. Nelson, N. 
+Shamsudhin, H. Su et al., “Progress in robotics for combating infectious diseases,” Science Robotics, 
+vol. 6, no. 52, p. eabf1462, 2021. 
+[5] J. Shang, J. Zhang, and C. Li, “Trajectory tracking control of agv based on time-varying state 
+feedback,” EURASIP Journal on Wireless Communications and Networking, no. 1, pp. 1–12, 2021. 
+[6] M. De Ryck, M. Versteyhe, and F. Debrouwere, “Automated guided vehicle systems, state-of-theart control algorithms and techniques,” Journal of Manufacturing Systems, vol. 54, pp. 152–173, 
+2020
+[7] M. Labbe and F. Michaud, “Rtab-map as an open-source lidar and visual ´ simultaneous 
+localization and mapping library for large-scale and longterm online operation,” Journal of Field 
+Robotics, vol. 36, no. 2, pp. 416–446, 2019. 
+[8] K. Eckenhoff, P. Geneva, J. Bloecker, and G. Huang, “Multi-camera visual-inertial navigation with 
+online intrinsic and extrinsic calibration,” in 2019 International Conference on Robotics and 
+Automation (ICRA). IEEE, 2019, pp. 3158–3164
+[9] Mathew Gadd, Paul Newman. “A Framework for Infrastructure-Free Warehouse Navigation”. IEEE 
+International Conference on Robotics and Automation, 2015. 
+[10] Ganesan P, G.Sajiv , Megalan Leo.l. “Warehouse Management System using Microprocessor 
+Based Mobile Robotic Approach”. Third International Conference on Science Technology Engineering 
+& Management,2017. 
+[11] Kaveh Azadeh, René de Koster, and Debjit Roy. “Robotized and Automated Warehouse Systems 
+Review and Recent Developments”, 2017. 
+[12] Mr. Aniket Avinash Naik, Mrs. Meghana R Khare. Study of “WebSocket Protocol for Real-Time 
+Data Transfer”.International Reasearch Journal of Engineering and Technology,2020. 
+[13] Liu Qigang, Xiangyang Sun. “Research of Web Real-Time Communication Based on Web 
+Socket”.International Journal of Communications,Networks and System Sciences,January 2012. 
+[14] Abdullah Saleh Alqahtani, Robert Goodwin. “E-commerce Smartphone Application”. 
+International Journal of Advanced Computer Science and Applications, Vol. 3, No.8,2012.
+[15] I. Draganjac, D. Miklic, Z. Kova ´ ciˇ c, G. Vasiljevi ´ c, and S. Bogdan, ´ “Decentralized control of 
+multi-agv systems in autonomous warehousing applications,” IEEE Transactions on Automation 
+Science and Engineering, vol. 13, no. 4, pp. 1433–1447, 2016.
+[16] X. Pan, J. Shi, P. Luo, X. Wang, and X. Tang, “Spatial as deep: Spatial cnn for traffic scene 
+understanding,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 32, no. 1, 2018.
+[17] B. Guan, P. Vasseur, C. Demonceaux, and F. Fraundorfer, “Visual odometry using a homography 
+formulation with decoupled rotation and translation estimation using minimal solutions,” in 2018 
+IEEE International Conference on Robotics and Automation (ICRA). IEEE, 2018, pp. 2320–2327.
+[18] C. Zhao, B. Fan, J. Hu, Q. Pan, and Z. Xu, “Homography-based camera pose estimation with 
+known gravity direction for uav navigation,” Science China Information Sciences, vol. 64, no. 1, pp. 1–
+13, 2021.
+[19] D. Fox, W. Burgard, and S. Thrun, “The Dynamic Window Approach to Collision Avoidance,” IEEE 
+Robotics Automation Mag., Mar. 1997
