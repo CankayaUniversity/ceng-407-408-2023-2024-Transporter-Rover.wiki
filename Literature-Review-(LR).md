@@ -133,3 +133,5 @@ represented by a set U^obs. Each AGV travels to its allocated destination to tra
 goods during a simulation time T^sim [sec]. The two-dimensional location of AGV i at time t, where t 
 ∈ [0, T^sim], is represented by ui(t) and the antenna height of AGV i is denoted by Hi [m]. This paper 
 assumes AGV i follow the motion equation given as follows [19]:
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/Screenshot_3.png)
