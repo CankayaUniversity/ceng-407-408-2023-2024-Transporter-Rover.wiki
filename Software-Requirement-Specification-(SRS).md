@@ -137,3 +137,46 @@ The system is mandated to integrate robust access control measures, preventing u
 A user-friendly interface is to be devised for remote surveillance, empowering users to monitor the vehicle's status, oversee cargo, and receive real-time updates on operational parameters.
 ### 2.4.6.2. Manual Override Option:
 The system is to incorporate an alternative for manual override, granting operators the capacity to assume control in situations necessitating manual intervention, thus ensuring adaptability and flexibility.
+# 3. Use Case Scenarios for the Autonomous Warehouse Vehicle Project
+## 3.1. Cargo Pickup and Delivery:
+### Objective: The vehicle picks up cargo from a designated pickup point and securely delivers it to a specified drop-off point.
+### Scenarios:
+* The central control system initiates a cargo pickup request, specifying the pickup and delivery points.
+* The vehicle autonomously navigates to the pickup point, adapting its speed to environmental variables such as traffic.
+* Utilizing various sensors, the vehicle accurately identifies and picks up the cargo securely.
+* During transit, the vehicle dynamically adjusts its route based on real-time environmental conditions.
+* Upon reaching the delivery point, the vehicle safely unloads the cargo and completes the task.
+## 3.2. Line Following:
+### Objective: The vehicle accurately navigates by following designated lines within the warehouse.
+### Scenarios:
+* The vehicle starts its operation and initializes the line-following algorithm.
+* Using line-following sensors and cameras, the vehicle continuously tracks and adjusts its position relative to designated lines.
+* In cases of poor line quality, the vehicle employs image processing algorithms to enhance line detection and maintain precise navigation.
+* The vehicle responds to sudden line deviations or changes, ensuring continuous and accurate line following.
+## 3.3. Obstacle Avoidance:
+### Objective: The vehicle navigates safely within the warehouse, avoiding both static and dynamic obstacles.
+### Scenarios:
+* The vehicle's sensors constantly scan the surroundings for obstacles, including both static structures and moving entities.
+* Upon detecting an obstacle, the vehicle evaluates its position and motion to create a dynamic obstacle map.
+* Using path planning algorithms, the vehicle devises an alternative route to circumvent obstacles efficiently.
+* In critical situations where collision risk is high, the emergency stop system activates, bringing the vehicle to an immediate halt.
+## 3.4. Autonomous Parking:
+### Objective: The vehicle autonomously parks in designated areas within the warehouse.
+### Scenarios:
+* The vehicle identifies available parking zones using a combination of sensors and image processing techniques.
+* Utilizing precise maneuvering algorithms, the vehicle navigates to the designated parking area.
+* During the parking process, the vehicle continuously monitors its surroundings, adjusting its position for optimal parking.
+* Upon successful parking, the system updates the vehicle's status, optimizing energy usage, and automatically shutting down.
+## 3.5. System Integration and Communication:
+### Objective: The vehicle seamlessly communicates and integrates with the central control system.
+### Scenarios:
+* The central control system issues real-time commands to the vehicle, such as initiating tasks or updating routes.
+* The vehicle acknowledges received commands and provides constant updates on its status, location, and environmental conditions.
+* In the event of communication disruption, the vehicle activates failsafe protocols, ensuring safe operation or stopping when necessary.
+## 3.6. Safety and Security:
+### Objective: The vehicle is prepared for any security threat and operates safely.
+### Scenarios:
+* The vehicle is equipped with a comprehensive set of security protocols to handle emergencies or unforeseen circumstances.
+* If a system error or security vulnerability is detected, the vehicle enters a safe mode, ceasing autonomous operations.
+* Emergency buttons or manual control options are available for operators to swiftly intervene in critical situations.
+* Continuous surveillance of the vehicle's surroundings ensures prompt threat assessment and avoidance.
