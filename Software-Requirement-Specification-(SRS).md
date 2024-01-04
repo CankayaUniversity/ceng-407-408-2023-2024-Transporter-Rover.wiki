@@ -69,14 +69,33 @@ Provide a user-friendly interface for remote monitoring that allows users to tra
 Flexibility and control will be provided by adding a manual override option for human intervention when necessary.
 # 2.3. General Constraints and Assumptions: Autonomous Warehouse Vehicle Project
 When defining the framework for an autonomous warehouse vehicle project, we consider various constraints and make certain assumptions that guide the development process.These constraints and assumptions serve as fundamental parameters, providing clarity and context for the  scope and implementation of the project.
-## 2.4.1. Constraints
-### 2.4.1.1. Hardware Realities: 
+## 2.3.1. Constraints
+### 2.3.1.1. Hardware Realities: 
 This project operates within the limits of  available hardware resources, including sensors, actuators, and computing capabilities.
-### 2.4.1.2. Budget Realities: 
+### 2.3.1.2. Budget Realities: 
 Financial constraints shape projects and require adherence to a given budget throughout development and deployment.
-### 2.4.1.3. Compliance: 
+### 2.3.1.3. Compliance: 
 Vehicle design and functionality must comply with existing safety and regulatory standards for autonomous systems in warehouse environments.
-### 2.4.1.4. Temporal Pressures:
+### 2.3.1.4. Temporal Pressures:
 A predefined timeline dictates the project's pace, necessitating efficient development, testing, and deployment phases.
-### 2.4.1.5. Operational Context:
+### 2.3.1.5. Operational Context:
 Tailored for warehouse use, the autonomous vehicle's operation is constrained by the distinctive characteristics and layout of such environments.
+## 2.3.2. Assumptions:
+### 2.3.2.1 Stable Illumination:
+The project assumes a consistent and sufficient level of lighting within the warehouse for the effective operation of computer vision systems.
+### 2.3.2.2 Obstacle Variety:
+Both static and dynamic obstacles are assumed to exist within the warehouse, and the vehicle is designed to adapt to diverse scenarios.
+### 2.3.2.3. Clearly Defined Markings:
+Efficient line following presupposes the presence of distinct and discernible markings on the warehouse floor.
+### 2.3.2.4. Charging Infrastructure:
+The assumption is that a reliable charging infrastructure is in place within the warehouse to meet the autonomous vehicle's periodic charging needs.
+### 2.3.2.5. Reliable Connectivity:
+Stable and uninterrupted network connectivity is assumed to enable seamless real-time communication between the autonomous vehicle and the central control system.
+### 2.3.2.6.Navigable Pathways:
+The project assumes the availability of unobstructed and navigable pathways within the warehouse for smooth cargo pickup, transportation, and delivery.
+### 2.3.2.7. Localized Operations:
+Designed for localized operations, the autonomous vehicle is limited to the defined warehouse space and doesn't consider external navigation.
+### 2.3.2.8. Predictable Cargo Handling:
+The project assumes a structured cargo handling process, with predefined pickup and drop-off points to facilitate efficient and automated operations.
+### 2.3.2.9. Emergency Response:
+The assumption is that established emergency protocols are in place, ensuring that the autonomous vehicle operates within safety parameters in unforeseen events.
