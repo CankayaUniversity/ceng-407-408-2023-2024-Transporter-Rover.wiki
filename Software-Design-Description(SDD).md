@@ -60,3 +60,4 @@ Algorithms are used to calculate the shortest possible route by considering the 
 * The vehicle follows these instructions and tracks the designated route.
 * The algorithm continues to calculate and send instructions to the control panel to target the shortest route.
 An important part of the algorithm is to stop the vehicle when it reaches a distribution of less than approximately 30 centimeters. In this case, an alert directive is sent to stop the vehicle and activate the warning system. If this situation persists for 15 seconds or less, the alert system remains active.
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/ka%C3%A7%C4%B1%C5%9F%202.jpg)
