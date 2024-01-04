@@ -1,5 +1,7 @@
 ### 1. Introduction
 Automated Guided Vehicle (AGV) technology provides significant advantages in carrier loading, finding widespread applications in warehouses, production lines, and distribution processes. The objective of this project is to develop a reliable and effective AGV surveillance system by addressing challenges encountered in the normal navigation routes of AGVs.
+## 1.1. Purpose
+The fundamental purpose of this project is to enhance safety in logistics and production processes by mitigating potential risks caused by deviations in the navigation routes of AGVs. Additionally, the developed surveillance system will enable more accurate prediction of AGV movements, facilitating rapid alarm notifications in the presence of abnormal situations. This is crucial for ensuring the safety of warehouse personnel and contributing to the seamless progression of production processes.
 
 ## 1.2. Scope
 This project focuses on safety and efficiency issues in logistics and production processes where AGVs are utilized. The scope of the project includes the following areas:
