@@ -67,3 +67,16 @@ Implement security features to prevent unauthorized access and ensure the integr
 Provide a user-friendly interface for remote monitoring that allows users to track the vehicle's status, cargo, and location.
 ### Manual Override:
 Flexibility and control will be provided by adding a manual override option for human intervention when necessary.
+# 2.3. General Constraints and Assumptions: Autonomous Warehouse Vehicle Project
+When defining the framework for an autonomous warehouse vehicle project, we consider various constraints and make certain assumptions that guide the development process.These constraints and assumptions serve as fundamental parameters, providing clarity and context for the  scope and implementation of the project.
+## 2.4.1. Constraints
+### 2.4.1.1. Hardware Realities: 
+This project operates within the limits of  available hardware resources, including sensors, actuators, and computing capabilities.
+### 2.4.1.2. Budget Realities: 
+Financial constraints shape projects and require adherence to a given budget throughout development and deployment.
+### 2.4.1.3. Compliance: 
+Vehicle design and functionality must comply with existing safety and regulatory standards for autonomous systems in warehouse environments.
+### 2.4.1.4. Temporal Pressures:
+A predefined timeline dictates the project's pace, necessitating efficient development, testing, and deployment phases.
+### 2.4.1.5. Operational Context:
+Tailored for warehouse use, the autonomous vehicle's operation is constrained by the distinctive characteristics and layout of such environments.
