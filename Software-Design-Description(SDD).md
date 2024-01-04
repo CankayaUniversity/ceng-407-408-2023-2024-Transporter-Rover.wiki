@@ -63,3 +63,11 @@ An important part of the algorithm is to stop the vehicle when it reaches a dist
 
 ***
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/ka%C3%A7%C4%B1%C5%9F%202.jpg)
+
+***
+### 2.6.2. Navigation Algorithm
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/navigasyon%201.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/navigasyon%202.jpg)
+### 2.6.3. Mobility Algorithm
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/hareketlilik1.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/harektlili%202.jpg)
