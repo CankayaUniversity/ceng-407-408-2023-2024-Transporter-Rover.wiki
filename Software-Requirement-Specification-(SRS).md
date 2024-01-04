@@ -28,3 +28,42 @@ Calibration of coordinates between forward and downward-looking cameras, develop
 | ROS | Robot Operating System; an open-source software framework for developing and managing robotic applications. | 
 | Arduino | A popular microcontroller board platform for embedded system projects. | 
 ***
+## 2.2. Functional Requirements Overview: Autonomous Warehouse Vehicle Project
+In the quest to develop a state-of-the-art autonomous warehouse vehicle, functional requirements were meticulously crafted to ensure efficient cargo handling, obstacle avoidance and autonomous parking. The project includes advanced features such as line recognition, cargo collection and transportation, obstacle detection, path planning and precise autonomous parking. Below is an overview of the functional requirements:
+
+## 2.2.1. Line Tracking and Cargo Transportation:
+### Line Recognition:
+Computer vision techniques should be applied to accurately detect and follow designated lines in the warehouse environment.
+### Cargo Receiving:
+Autonomous capabilities will be developed for the vehicle to approach the cargo, recognize it, and safely remove it from a specific pickup point.
+### Cargo Transportation:
+Stability and safety during cargo transportation is ensured by using a combination of sensors and robust control algorithms.
+## 2.3.2. Unblocking:
+### Obstacle Detection:
+We used a combination of computer vision and sensor-based systems to detect obstacles in the vehicle's path.
+### Route Planning:
+We applied dynamic path planning algorithms to enable the vehicle to navigate around obstacles and optimize the route to the destination.
+### Emergency stop:
+An emergency stop mechanism will be integrated to reduce possible collisions in unforeseen situations.
+## 2.3.3. Autonomous Parking:
+### Parking Zone Recognition:
+Sensors and computer vision will be used to recognize designated parking zones within the warehouse.
+### Precision Parking:
+Precise autonomous parking techniques will be developed to ensure correct positioning of the vehicle in designated parking areas.
+### Automatic Shutdown:
+We will implement a system that will enable the vehicle to shut down autonomously after the parking process is successfully completed.
+## 2.3.4. System Integration and Communication:
+### Integration with Central System:
+We will establish seamless integration with a central system to receive pick-up and drop-off instructions.
+### Communication Protocols:
+Implement reliable communication protocols for real-time data exchange between the vehicle and the central system.
+## 2.3.5. Safety and security:
+### Emergency Protocols:
+Define protocols and mechanisms for handling emergencies, including safe cargo evacuation and systematic shutdown.
+### Security precautions:
+Implement security features to prevent unauthorized access and ensure the integrity and security of cargo during transportation.
+## 2.3.6. User interface:
+### Remote monitoring:
+Provide a user-friendly interface for remote monitoring that allows users to track the vehicle's status, cargo, and location.
+### Manual Override:
+Flexibility and control will be provided by adding a manual override option for human intervention when necessary.
