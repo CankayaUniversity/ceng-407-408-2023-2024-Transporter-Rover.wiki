@@ -28,3 +28,35 @@ The main objectives of our project are as follows:
 | Arduino | An electronic platform and programming language used for embedded systems and prototyping. | 
 | Jetson Nano | An embedded system and artificial intelligence computing platform produced by NVIDIA. Designed for high-performance computing and deep learning applications. | 
 ***
+# 2. System Overview
+## 2.1 Project Objectives
+The Autonomous Warehouse Vehicle Project encompasses an automation system designed to perform cargo transportation and placement tasks within a warehouse. 
+The primary objectives are as follows:
+* Achieving autonomous pickup and delivery of cargo.
+* Integrating line tracking, obstacle avoidance, and autonomous parking capabilities.
+* Enhancing material movement within the warehouse to optimize operational efficiency.
+## 2.2 System Architecture
+The autonomous warehouse vehicle includes a set of integrated systems and components. 
+The key components are as follows:
+* Line Tracking Module: Detects lines drawn on the floor to enable the vehicle to move along specific routes.
+* Obstacle Detection Module: Utilizes sensors to detect obstacles around the vehicle and develops strategies to safely avoid these obstacles.
+* Autonomous Parking Module: Employs algorithms and precision sensors to park the vehicle safely in a designated storage area.
+* Control Algorithms: Software algorithms coordinating various tasks and directing the vehicle's movements.
+## 2.3 Software and Programming Languages
+The project will utilize C and C++ programming languages, offering features suitable for general-purpose programming and embedded systems. Additionally, the Arduino and Jetson Nano platforms will be integrated into the project.
+## 2.4 External Libraries and Frameworks
+External libraries such as OpenCV for line tracking and object detection and frameworks like YOLO (You Only Look Once) will be used in the project.
+## 2.5 System Integration
+The integration of the autonomous warehouse vehicle system involves the interaction of various components and modules. Line tracking, obstacle avoidance, and autonomous parking modules are integrated by control algorithms, and an interface is provided.
+## 2.6 Algorithms
+### 2.6.1. Obstacle Detection and Avoidance Algorithm:
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/wiki_images/ka%C3%A7%C4%B1%C5%9F%201.jpg)
+
+Algorithms are used to calculate the shortest possible route by considering the surroundings and the distribution obtained from the ultrasonic sensor.
+* At the starting point, the algorithm places a starting marker.
+* The algorithm continuously analyzes the surroundings and the distribution obtained from the ultrasonic sensor.
+* Based on the information about the surroundings and the distribution obtained from the ultrasonic sensor, the algorithm calculates the nearest safe route.
+* To follow the safe route, the algorithm sends instructions to the vehicle's control panel.
+* The vehicle follows these instructions and tracks the designated route.
+* The algorithm continues to calculate and send instructions to the control panel to target the shortest route.
+An important part of the algorithm is to stop the vehicle when it reaches a distribution of less than approximately 30 centimeters. In this case, an alert directive is sent to stop the vehicle and activate the warning system. If this situation persists for 15 seconds or less, the alert system remains active.
