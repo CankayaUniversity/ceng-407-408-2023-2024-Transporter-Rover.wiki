@@ -13,3 +13,18 @@ Design and implementation of an AGV surveillance system, incorporating forward a
 
 * Image Processing and Fusion Strategy: 
 Calibration of coordinates between forward and downward-looking cameras, development of image processing, and fusion strategies.
+
+# 2. General Description
+***
+## 2.1. Glossary
+| Name | School ID |
+| --- | --- |
+| Actor | Entities utilizing the automatic parking system, including users, environmental sensors, other software and hardware components, Arduino, ROS, etc. | 
+| Object Detection | The ability to recognize obstacles and lines in digital images, video feeds, and environmental sensor data. | 
+| Computer Vision | The capability to analyze visual and environmental data to comprehend surroundings and recognize objects. | 
+| YOLO Models | Deep learning algorithms used for object detection. | 
+| C | A general-purpose programming language suitable for fulfilling low-level control and processing requirements in the project.| 
+| C++ | A general-purpose programming language supporting object-oriented programming, applicable for complex algorithms in the project. | 
+| ROS | Robot Operating System; an open-source software framework for developing and managing robotic applications. | 
+| Arduino | A popular microcontroller board platform for embedded system projects. | 
+***
