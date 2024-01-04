@@ -99,3 +99,41 @@ Designed for localized operations, the autonomous vehicle is limited to the defi
 The project assumes a structured cargo handling process, with predefined pickup and drop-off points to facilitate efficient and automated operations.
 ### 2.3.2.9. Emergency Response:
 The assumption is that established emergency protocols are in place, ensuring that the autonomous vehicle operates within safety parameters in unforeseen events.
+# 2.4. Specific Requirements: Autonomous Warehouse Vehicle Project
+The precise demands for the self-governing warehouse vehicle initiative encompass an exhaustive array of functionalities, attributes, and capacities designed to facilitate effective management of goods, seamless maneuvering around obstacles, and self-directed parking within the confines of the warehouse environment.
+## 2.4.1. Route Following and Cargo Management:
+### 2.4.1.1. Path Recognition:
+The automated vehicle is expected to employ sophisticated computer vision algorithms to accurately identify and adhere to designated pathways within the warehouse, ensuring precise navigation.
+### 2.4.1.2. Cargo Retrieval:
+A sophisticated mechanism is to be devised to empower the vehicle to independently approach predefined pickup locations, recognize cargo, and securely elevate it onto the vehicle.
+### 2.4.1.3. Cargo Conveyance:
+The system will integrate robust cargo handling mechanisms, leveraging sensors and control algorithms to ensure the steadfast transportation of cargo during the vehicle's traversal within the warehouse.
+## 2.4.2. Obstacle Evading:
+### 2.4.2.1 Obstacle Identification:
+A comprehensive suite of sensors, including lidar and ultrasonic sensors, is mandated to be deployed for the detection of both stationary and dynamic obstacles obstructing the vehicle's route.
+### 2.4.2.2 Pathway Planning:
+Dynamic algorithms for path planning will be implemented to enable the vehicle to adeptly navigate around obstacles, optimizing routes for the seamless transportation of cargo.
+### 2.4.2.3 Emergency Halting:
+An integrated emergency halt system will be put in place, activated by the proximity of obstacles, ensuring immediate cessation to prevent collisions and uphold warehouse safety.
+## 2.5.3. Self-Directed Parking:
+### 2.5.3.1. Recognition of Parking Zones:
+The vehicle is slated to utilize a blend of sensors and computer vision for the identification and localization of designated parking areas within the warehouse.
+### 2.5.3.2. Precision Parking:
+Cutting-edge algorithms will be formulated to facilitate meticulous self-directed parking, enabling the vehicle to position itself with precision within specified parking zones.
+### 2.5.3.3. Automated Power Down:
+Upon the successful completion of parking, an autonomous shutdown procedure is to be instituted, optimizing energy consumption and ensuring operational efficiency.
+## 2.4.4. Integration with Central System and Communication:
+### 2.4.4.1 Incorporation with the Central System:
+The autonomous vehicle is required to seamlessly integrate with a central control system, facilitating efficient communication and coordination of tasks related to pickup, transportation, and delivery.
+### 2.4.4.2 Real-time Data Exchange:
+Implementing reliable and low-latency communication protocols is imperative to facilitate real-time data exchange between the autonomous vehicle and the central control system.
+## 2.4.5. Safety and Security Measures:
+### 2.4.5.1 Emergency Procedures:
+A comprehensive set of emergency procedures will be articulated and implemented to guarantee the safety of both the vehicle and the warehouse environment in unforeseen or emergency scenarios.
+### 2.4.5.2 Controlled Access:
+The system is mandated to integrate robust access control measures, preventing unauthorized access to the vehicle's control systems and cargo, thereby ensuring the security of operations.
+## 2.4.6. User Interface Design:
+### 2.4.6.1. Remote Surveillance:
+A user-friendly interface is to be devised for remote surveillance, empowering users to monitor the vehicle's status, oversee cargo, and receive real-time updates on operational parameters.
+### 2.4.6.2. Manual Override Option:
+The system is to incorporate an alternative for manual override, granting operators the capacity to assume control in situations necessitating manual intervention, thus ensuring adaptability and flexibility.
