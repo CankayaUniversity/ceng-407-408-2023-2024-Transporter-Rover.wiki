@@ -4,7 +4,10 @@ Automated Guided Vehicle (AGV) technology provides significant advantages in car
 ## 1.2. Scope
 This project focuses on safety and efficiency issues in logistics and production processes where AGVs are utilized. The scope of the project includes the following areas:
 
-# Safety of AGV Trajectories: Prevention of collision risks, chaotic situations, and disruptions in production processes arising from deviations in the normal routes of AGVs.
-# Surveillance System Design: Design and implementation of an AGV surveillance system, incorporating forward and downward-facing cameras.
+* Safety of AGV Trajectories: 
+Prevention of collision risks, chaotic situations, and disruptions in production processes arising from deviations in the normal routes of AGVs.
+* Surveillance System Design: 
+Design and implementation of an AGV surveillance system, incorporating forward and downward-facing cameras.
 
-# Image Processing and Fusion Strategy: Calibration of coordinates between forward and downward-looking cameras, development of image processing, and fusion strategies.
+* Image Processing and Fusion Strategy: 
+Calibration of coordinates between forward and downward-looking cameras, development of image processing, and fusion strategies.
