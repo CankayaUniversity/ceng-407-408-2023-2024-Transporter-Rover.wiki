@@ -17,7 +17,7 @@ Calibration of coordinates between forward and downward-looking cameras, develop
 # 2. General Description
 ***
 ## 2.1. Glossary
-| Name | School ID |
+| Name | Definition |
 | --- | --- |
 | Actor | Entities utilizing the automatic parking system, including users, environmental sensors, other software and hardware components, Arduino, ROS, etc. | 
 | Object Detection | The ability to recognize obstacles and lines in digital images, video feeds, and environmental sensor data. | 
