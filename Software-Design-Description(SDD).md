@@ -9,3 +9,22 @@ The main objectives of our project are as follows:
 * Obstacle Avoidance: The vehicle should be capable of detecting obstacles in its surroundings using sensors and navigate around them safely or choose an alternative route.
 * Autonomous Parking: The vehicle should be able to park safely in a designated storage area. This process should be accomplished through precise sensors and algorithms.
 * Safety and Efficiency: The software should adhere to safety standards while executing the vehicle's movements and tasks. Additionally, it should operate efficiently to maximize material movement within the warehouse.
+
+***
+## 1.4. Definitions
+| Name | Definition |
+| --- | --- |
+| Autonomous Warehouse Vehicle | A vehicle that automates cargo transportation and placement tasks within a warehouse. | 
+| Line Tracking | The process of detecting and following lines drawn on the floor to enable the vehicle to move along specific routes within the warehouse. | 
+| Obstacle Avoidance | The capability of the vehicle to detect obstacles within the warehouse using sensors and avoid them safely. | 
+| Autonomous Parking | The ability of the vehicle to park safely in a designated storage area. This process is accomplished through precise sensors and algorithms. | 
+| Computer Vision | A subfield of Artificial Intelligence focused on recognizing and understanding objects using visual inputs.| 
+| YOLO Models | YOLO (You Only Look Once) Models are a family of object detection algorithms used in real-time computer vision applications. | 
+| Sensors | Hardware components on the vehicle used to collect environmental data for line tracking, obstacle avoidance, and autonomous parking processes. | 
+| Control Algorithms | Software algorithms that guide the vehicle's movements and coordinate tasks. |
+| Database | An organized collection of structured data storing user settings, camera configurations, and statistical data for local processing in Insightio. | 
+| UI (User Interface) | The graphical or text-based interface facilitating interaction between the user and the application. | 
+| C and C++ | General-purpose programming languages used for various applications, ranging from low-level operations to high-level applications. | 
+| Arduino | An electronic platform and programming language used for embedded systems and prototyping. | 
+| Jetson Nano | An embedded system and artificial intelligence computing platform produced by NVIDIA. Designed for high-performance computing and deep learning applications. | 
+***
