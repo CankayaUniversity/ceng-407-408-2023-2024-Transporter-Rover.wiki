@@ -1,0 +1,1 @@
+[grup 8 poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Transporter-Rover/blob/main/documents/Afiş%20(2).pdf)
